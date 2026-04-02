@@ -23,7 +23,7 @@ export default function Gallery() {
 
       <section className="section">
         <div className="container">
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(300px, 1fr))', gap: '1rem', autoRows: '300px' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(300px, 1fr))', gap: '1rem', gridAutoRows: '300px' }}>
             {images.map((img, idx) => {
               let gridStyles = {};
               // A pseudo masonry effect for visual interest
