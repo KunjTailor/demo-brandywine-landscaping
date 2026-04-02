@@ -1,0 +1,33 @@
+.locallift-watermark {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: rgba(30, 41, 59, 0.85); /* Slate with opacity */
+  color: var(--color-white);
+  padding: 0.5rem 1rem;
+  border-radius: 50px;
+  font-size: 0.8rem;
+  font-weight: 400;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  z-index: 9999;
+  backdrop-filter: blur(4px);
+  box-shadow: var(--box-shadow);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  pointer-events: none; /* Let clicks pass through if it overlaps anything */
+  transition: opacity 0.3s ease;
+}
+
+.watermark-icon {
+  opacity: 0.8;
+}
+
+@media (max-width: 768px) {
+  .locallift-watermark {
+    bottom: 10px;
+    right: 50%;
+    transform: translateX(50%);
+    width: max-content;
+  }
+}

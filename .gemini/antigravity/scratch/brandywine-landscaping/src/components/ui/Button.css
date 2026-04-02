@@ -1,0 +1,6 @@
+/* Button styles are currently handled globally in index.css */
+/* This file is just here to satisfy the import in Button.tsx, though you can add specific component-level styles here if desired */
+
+.btn {
+  /* Inherited from index.css */
+}
