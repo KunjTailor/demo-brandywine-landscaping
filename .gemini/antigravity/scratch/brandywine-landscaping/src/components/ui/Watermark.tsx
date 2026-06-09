@@ -1,4 +1,3 @@
-import React from 'react';
 import './Watermark.css';
 import { Info } from 'lucide-react';
 

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { HeroSection } from '../components/ui/HeroSection';
 import { Button } from '../components/ui/Button';
 import { ChevronDown } from 'lucide-react';
@@ -24,8 +24,9 @@ export default function Hardscaping() {
 
   return (
     <div className="page-service-detail">
-      <HeroSection 
+      <HeroSection
         height="medium"
+        eyebrow="Hardscaping"
         title="Custom Hardscaping"
         subtitle="Structural elegance meets outdoor durability."
         image="/images/hero-hardscape.png"

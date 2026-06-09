@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { HeroSection } from '../components/ui/HeroSection';
 import { Button } from '../components/ui/Button';
 import { ChevronDown } from 'lucide-react';
@@ -24,8 +24,9 @@ export default function LawnMaintenance() {
 
   return (
     <div className="page-service-detail">
-      <HeroSection 
+      <HeroSection
         height="medium"
+        eyebrow="Lawn & Property Care"
         title="Comprehensive Lawn Maintenance"
         subtitle="Meticulous turf care and property maintenance services."
         image="/images/hero-maintenance.png"

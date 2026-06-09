@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { HeroSection } from '../components/ui/HeroSection';
 import { Button } from '../components/ui/Button';
 import { ChevronDown } from 'lucide-react';
@@ -24,8 +24,9 @@ export default function LandscapeDesign() {
 
   return (
     <div className="page-service-detail">
-      <HeroSection 
+      <HeroSection
         height="medium"
+        eyebrow="Landscape Design"
         title="Landscape Design & Installation"
         subtitle="Custom, lush environments designed specifically for your home's architecture."
         image="/images/hero-landscape.png"

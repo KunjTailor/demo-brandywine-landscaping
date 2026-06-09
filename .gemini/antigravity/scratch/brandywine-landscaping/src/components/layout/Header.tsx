@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Menu, X, Phone } from 'lucide-react';
 import { Button } from '../ui/Button';
@@ -22,6 +22,7 @@ export function Header() {
   }, [location]);
 
   return (
+    <>
     <header className={`header ${isScrolled ? 'scrolled' : ''}`}>
       <div className="container header-container">
         <Link to="/" className="logo">
@@ -57,6 +58,7 @@ export function Header() {
           </button>
         </div>
       </div>
+    </header>
 
       {/* Mobile Menu */}
       <div className={`mobile-nav ${isMobileMenuOpen ? 'open' : ''}`}>
@@ -80,6 +82,6 @@ export function Header() {
           </div>
         </div>
       </div>
-    </header>
+    </>
   );
 }

@@ -1,4 +1,3 @@
-import React from 'react';
 import { HeroSection } from '../components/ui/HeroSection';
 import { Button } from '../components/ui/Button';
 import './ServicesOverview.css';
@@ -30,8 +29,9 @@ export default function ServicesOverview() {
 
   return (
     <div className="page-services">
-      <HeroSection 
+      <HeroSection
         height="medium"
+        eyebrow="What We Do"
         title="Our Services"
         subtitle="Professional landscaping and hardscaping tailored to your property."
         image="/images/hero-landscape.png"
@@ -57,9 +57,9 @@ export default function ServicesOverview() {
                   <h3>{service.title}</h3>
                   <p>{service.desc}</p>
                   <ul className="service-feature-list">
-                    <li>✓ Custom planning & strategy</li>
-                    <li>✓ Premium localized materials</li>
-                    <li>✓ Professional installation</li>
+                    <li>Custom planning &amp; strategy</li>
+                    <li>Premium localized materials</li>
+                    <li>Professional installation</li>
                   </ul>
                   <Button href={service.link} variant="primary">Explore {service.title.split(' ')[0]}</Button>
                 </div>

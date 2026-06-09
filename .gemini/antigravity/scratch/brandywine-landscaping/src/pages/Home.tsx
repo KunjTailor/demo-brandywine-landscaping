@@ -1,4 +1,3 @@
-import React from 'react';
 import { HeroSection } from '../components/ui/HeroSection';
 import { Button } from '../components/ui/Button';
 import { CheckCircle2, Leaf, Star, ShieldCheck } from 'lucide-react';
@@ -7,7 +6,8 @@ import './Home.css';
 export default function Home() {
   return (
     <div className="page-home">
-      <HeroSection 
+      <HeroSection
+        eyebrow="Chester County, PA · Est. 2012"
         title="Elevate Your Outdoor Living"
         subtitle="Chester County's premier landscape design, hardscaping, and property maintenance experts since 2012."
         image="/images/hero-landscape.png"
@@ -44,6 +44,7 @@ export default function Home() {
       <section className="section">
         <div className="container split-layout">
           <div className="split-content">
+            <span className="eyebrow">Why Brandywine</span>
             <h2 className="section-title left">Why Homeowners Choose Brandywine</h2>
             <p>For over a decade, we've been transforming properties across Downingtown, West Chester, Exton, and Malvern.</p>
             <ul className="benefits-list">
@@ -61,6 +62,7 @@ export default function Home() {
 
       <section className="section bg-primary text-white">
         <div className="container text-center split-cta">
+          <span className="eyebrow centered">Get Started</span>
           <h2>Ready to Transform Your Property?</h2>
           <p>Schedule a consultation with our design experts today and get a detailed, transparent estimate.</p>
           <div className="cta-buttons">

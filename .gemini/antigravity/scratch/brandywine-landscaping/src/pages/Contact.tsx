@@ -17,8 +17,9 @@ export default function Contact() {
 
   return (
     <div className="page-contact">
-      <HeroSection 
+      <HeroSection
         height="small"
+        eyebrow="Get In Touch"
         title="Contact Us"
         subtitle="Let's start discussing your project."
         image="/images/hero-hardscape.png"

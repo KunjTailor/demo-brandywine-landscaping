@@ -1,6 +1,6 @@
-import React from 'react';
 import { HeroSection } from '../components/ui/HeroSection';
 import { Star } from 'lucide-react';
+import './Reviews.css';
 
 export default function Reviews() {
   const reviews = [
@@ -28,8 +28,9 @@ export default function Reviews() {
 
   return (
     <div className="page-reviews">
-      <HeroSection 
+      <HeroSection
         height="small"
+        eyebrow="Testimonials"
         title="Client Reviews"
         subtitle="Don't just take our word for it."
         image="/images/hero-maintenance.png"
@@ -42,20 +43,21 @@ export default function Reviews() {
             <p className="section-subtitle">Read what homeowners in Chester County have to say about our landscape and hardscape services.</p>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '2rem', marginTop: '3rem' }}>
+          <div className="reviews-grid">
             {reviews.map((review, idx) => (
-              <div key={idx} style={{ backgroundColor: 'var(--color-bg)', padding: '2rem', borderRadius: 'var(--border-radius)', boxShadow: 'var(--box-shadow)', border: '1px solid var(--color-tertiary)' }}>
-                <div style={{ display: 'flex', gap: '4px', marginBottom: '1rem', color: '#F59E0B' }}>
-                  <Star fill="currentColor" size={20} />
-                  <Star fill="currentColor" size={20} />
-                  <Star fill="currentColor" size={20} />
-                  <Star fill="currentColor" size={20} />
-                  <Star fill="currentColor" size={20} />
+              <div key={idx} className="review-card">
+                <div className="review-stars">
+                  {Array.from({ length: 5 }).map((_, i) => (
+                    <Star key={i} fill="currentColor" size={18} />
+                  ))}
                 </div>
-                <p style={{ fontStyle: 'italic', marginBottom: '1.5rem' }}>"{review.text}"</p>
-                <div>
-                  <strong style={{ display: 'block', color: 'var(--color-text)' }}>{review.name}</strong>
-                  <span style={{ fontSize: '0.9rem', color: 'var(--color-slate)' }}>{review.location}</span>
+                <p className="review-text">{review.text}</p>
+                <div className="review-author">
+                  <span className="review-avatar" aria-hidden="true">{review.name.charAt(0)}</span>
+                  <div>
+                    <strong>{review.name}</strong>
+                    <span>{review.location}</span>
+                  </div>
                 </div>
               </div>
             ))}

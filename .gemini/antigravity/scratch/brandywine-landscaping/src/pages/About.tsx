@@ -1,12 +1,12 @@
-import React from 'react';
 import { HeroSection } from '../components/ui/HeroSection';
 import { Button } from '../components/ui/Button';
 
 export default function About() {
   return (
     <div className="page-about">
-      <HeroSection 
+      <HeroSection
         height="small"
+        eyebrow="Our Story"
         title="About Brandywine"
         subtitle="Rooted in Chester County Since 2012"
         image="/images/hero-landscape.png"
